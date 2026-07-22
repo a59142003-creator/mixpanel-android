@@ -23,7 +23,7 @@ androidXTestOrchestrator = "1.6.1"
 androidXTestCore = "1.7.0"
 ktlint = "12.1.2"
 
-coreKtx = "1.15.0" # Capped to support minSdk 21
+coreKtx = "1.19.0" # Capped to support minSdk 21
 lifecycle = "2.9.4" # Capped to support minSdk 21
 robolectric = "4.14.1" # Capped to support minSdk 21
 uiAndroid = "1.7.7" # Capped to support minSdk 21
